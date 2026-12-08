@@ -302,10 +302,12 @@ All public packages use lockstep versions, including prereleases, through these 
 **Theme**: Fill the gaps the frapx integration lab found when driving shaders
 and offline rendering from vixeq. Every item is additive; no 1.0 API changes.
 
-- [ ] Pure time-based evaluation for shader and offline rendering: a free-function sampler for a single `SequenceProject`, a "last step at or before" query, envelopes evaluated from position alone (with attack and look-ahead), and a hold easing (issue [#5](https://github.com/kramhash/vixeq/issues/5)).
+- [x] Pure time-based evaluation for shader and offline rendering: a free-function sampler for a single `SequenceProject`, a "last step at or before" query, envelopes evaluated from position alone (with attack and look-ahead), and a hold easing (issue [#5](https://github.com/kramhash/vixeq/issues/5)).
 - [x] Output-latency compensation on the audio transports (issue [#6](https://github.com/kramhash/vixeq/issues/6)).
-- [ ] Move the playground visualizer to `@frapx/fx-canvas` with `bindUniforms`, after the pure evaluation API lands (issue [#7](https://github.com/kramhash/vixeq/issues/7)).
-- [ ] Public `getDurationMs()` / `getDurationBeats()` on `SequencerEngine`, `ArrangementEngine`, and `TimelineEngine`.
+- [x] Move the playground visualizer to `@frapx/fx-canvas` with `bindUniforms`, after the pure evaluation API lands (issue [#7](https://github.com/kramhash/vixeq/issues/7)).
+- [x] Public `getDurationMs()` / `getDurationBeats()` on `SequencerEngine`, `ArrangementEngine`, and `TimelineEngine` (issue [#45](https://github.com/kramhash/vixeq/issues/45)).
+- [x] Sample an `ArrangementProject` at a transport position in ms with `sampleProject` (issue [#47](https://github.com/kramhash/vixeq/issues/47)).
+- [ ] Publish `1.1.0` after the packed packages pass in a real consumer (issue [#56](https://github.com/kramhash/vixeq/issues/56)).
 
 Caller-supplied track ids moved to 1.0.0-rc.1 (RC1J).
 

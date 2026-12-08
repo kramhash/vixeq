@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.1.0 - 2026-12-08
+
+Additive: time-based evaluation for shaders and offline rendering, output-latency
+compensation on the audio transports, and duration getters on the Engines. No
+1.0 API is removed or renamed.
 
 ### Added
 
