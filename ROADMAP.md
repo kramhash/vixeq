@@ -307,7 +307,7 @@ and offline rendering from vixeq. Every item is additive; no 1.0 API changes.
 - [x] Move the playground visualizer to `@frapx/fx-canvas` with `bindUniforms`, after the pure evaluation API lands (issue [#7](https://github.com/kramhash/vixeq/issues/7)).
 - [x] Public `getDurationMs()` / `getDurationBeats()` on `SequencerEngine`, `ArrangementEngine`, and `TimelineEngine` (issue [#45](https://github.com/kramhash/vixeq/issues/45)).
 - [x] Sample an `ArrangementProject` at a transport position in ms with `sampleProject` (issue [#47](https://github.com/kramhash/vixeq/issues/47)).
-- [ ] Publish `1.1.0` after the packed packages pass in a real consumer (issue [#56](https://github.com/kramhash/vixeq/issues/56)).
+- [x] Publish `1.1.0` after the packed packages pass in a real consumer (issue [#56](https://github.com/kramhash/vixeq/issues/56)).
 
 Caller-supplied track ids moved to 1.0.0-rc.1 (RC1J).
 
