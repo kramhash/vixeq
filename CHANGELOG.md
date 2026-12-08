@@ -6,6 +6,34 @@ Additive: time-based evaluation for shaders and offline rendering, output-latenc
 compensation on the audio transports, and duration getters on the Engines. No
 1.0 API is removed or renamed.
 
+### Published
+
+- Published `@vixeq/core`, `@vixeq/react`, and `@vixeq/player-react` at
+  `1.1.0` under the `latest` dist-tag, with npm provenance attestations.
+  - [`@vixeq/core@1.1.0`](https://www.npmjs.com/package/@vixeq/core/v/1.1.0)
+  - [`@vixeq/react@1.1.0`](https://www.npmjs.com/package/@vixeq/react/v/1.1.0)
+  - [`@vixeq/player-react@1.1.0`](https://www.npmjs.com/package/@vixeq/player-react/v/1.1.0)
+- Verified release gates before publish: typecheck, build, unit tests, API
+  checks, behavior matrix, packed-package smoke (every official example built
+  against the packed tarballs), CI on the version-bump PR (Node 22/24/26, E2E,
+  docs), and the Publish workflow's dry run and gates.
+- Validated the packed packages in a real consumer before publish, a site of
+  music-synced shader loops built on frapx. Its song uniforms moved from
+  hand-written step lookups to `lastStepAt`, `hold`, and `sampleProject` with
+  its offline renders unchanged byte for byte, and a new piece drives its
+  motion with `envelopeAt` (`leadMs`) and `lastStepAt`. It type-checks,
+  builds, runs in a browser, and renders the same frames from the registry
+  packages.
+- Verified the provenance attestation: `dist.attestations` is present on all
+  three packages, and `npm audit signatures` in a clean consumer reports
+  verified registry signatures and attestations.
+- Verified against clean consumers installing from the npm registry (not
+  local tarballs), on React 19 with TypeScript 6.0, React 18, TypeScript 5.5,
+  and TypeScript 7.0: ESM/CJS imports, Timeline/Arrangement migration APIs,
+  public types, React SSR, and Vite builds all pass, and on React 19 every
+  official example builds against them. `publint` and Are The Types Wrong
+  (`node16`) pass on the registry packages.
+
 ### Added
 
 - `@vixeq/core`: `latencyCompensation` on `createAudioBufferTransport` and
