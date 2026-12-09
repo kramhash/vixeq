@@ -58,6 +58,20 @@ pnpm --filter vixeq-example-cycling-workout dev
 
 The hosted playground demonstrates the full package stack: https://kramhash.github.io/vixeq/
 
+## Made with vixeq
+
+Seamless loops whose picture follows its own song, drawn with
+[frapx](https://kramhash.github.io/frapx/). Each song is a vixeq arrangement,
+and the picture reads its steps as a pure function of time, so any frame renders
+the same however it is reached.
+
+- [LIMINAL VEIN](https://youtube.com/shorts/hRQf1SeQ8hw): every kick and ring
+  pulse is a step in the arrangement.
+- [SPINE](https://youtube.com/shorts/TaAYNMDJ7qQ): how the layers turn in each
+  bar comes from the arrangement.
+- [INFOLD](https://youtube.com/shorts/D9b3fUCtsfY): a 9-bar song (calm, drop,
+  break) refolds the land on each kick and tears the picture in the break.
+
 ## Documentation
 
 Guides and the generated API reference for all three packages are published at
